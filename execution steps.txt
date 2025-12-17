@@ -1,0 +1,5 @@
+python 3.10
+install requirements 
+Provide path in 44 line
+then run as
+streamlit run app.py
